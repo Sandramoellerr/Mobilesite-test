@@ -1,0 +1,312 @@
+/*************** Reset *********************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+/************** font mindst 2***********/
+@font-face {
+  font-family: "lora";
+  src:
+    url("font/lora-variablefont_wght-webfont.woff2") format("woff2"),
+    url("font/lora-variablefont_wght-webfont.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+/************** farver 4-8 ***********/
+
+.color1 {
+  color: #ff6f91;
+}
+
+.color2 {
+  color: #fd7a00;
+}
+
+.color3 {
+  color:  #ef3d67;
+}
+
+.color4 {
+  color: #ff0000;
+}
+
+.color5 {
+  color: burlywood;
+}
+
+.color6{
+ color: ; rgb(103, 76, 55)
+}
+
+.color7{
+  color: #ffc75f;
+}
+
+a{
+  padding-left: 2rem;
+}
+p {
+  padding-left: 2rem;
+}
+
+h2{
+  padding-left: 2rem;
+}
+
+h3{
+ padding-left: 4rem;
+
+}
+ul{
+  margin-top: 2rem;
+  padding-left: 5rem;
+
+}
+/************** index/forside LYSERØD ***********/
+h1 {
+  font-family: "Gravitas One", serif;
+  color: #ff6f91;
+  margin-block: 13rem 1rem;
+  text-decoration: underline;
+  }
+h2 {
+  font-family: lora;
+  color: #ff6f91;
+  text-decoration: underline;
+}
+.farve{
+  color: rgb(103, 76, 55);
+  margin-left: 2rem;
+  margin-top: 1rem; 
+}
+
+h2 {
+  margin-block: 1rem;
+}
+
+img{
+
+width: 100%;
+height: auto;
+display: block;
+margin: 50px;
+border:20x solid burlywood;
+
+}
+
+p{
+  margin-left: 20rem;
+}
+dt{
+
+  margin-left: 4rem;
+  font-style: italic;
+  letter-spacing: 1rem;
+
+}
+
+.fed {
+  font-weight: bold;
+  color: #ff0000;
+}
+.fedd {
+  font-weight: bold;
+  color: #ff0000;
+}
+.feddd {
+  font-weight: bold;
+  color: #ff0000;
+}
+.fedddd {
+  font-weight: bold;
+  color: #ff0000;
+}
+/************** % i forsiden ***********/
+
+dd{
+  margin-left:4rem;
+
+}
+
+footer{
+    font-family: "Fira Sans", sans-serif;
+color: #ff5f5f;
+    margin-block: 30rem;
+}
+
+/************** min computer ORANGE ***********/
+
+h1 {
+  font-family: "Gravitas One", serif;
+  color: #fd7a00;;
+  margin-block: 2rem 1rem;
+  margin: 14rem;
+}
+
+
+.side2{
+ color: #fd7a00;
+  font-size: 340x;
+  white-space: nowrap;
+  
+}
+.orange{
+  color: #fd7a00;
+   text-decoration: underline;
+}
+
+.specifikationer{
+    color: #fd7a00;
+   text-decoration: underline;
+}
+
+h2 {
+  font-family: lora;
+  color: #fd7a00;
+  margin-left: 2rem;
+}
+
+h3 {
+  color: #ffc75f;
+  margin-block: 1rem 0rem;
+}
+
+h2 {
+  margin-block: 1rem;
+}
+
+p{
+
+  margin-left: 2rem;
+}
+
+a{
+
+   margin-left:2rem;
+   color: rgb(239, 12, 167);
+}
+
+
+footer{
+color: #ed3030;
+    margin-block: 1rem;
+}
+
+img{
+
+width: 100%;
+height: auto;
+display: block;
+margin: 20px;
+border:10px solid burlywood;
+
+}
+
+/************** operative PINK ***********/
+h1 {
+  font-family: "Gravitas One", serif;
+  color: #f41347;
+  margin-block: 2rem 1rem;
+}
+
+.side3{
+
+  color: #ef3d67;
+  margin-left: 10rem ;
+}
+.mac{
+  color: #ef3d67;
+}
+
+h2 {
+  font-family: lora;
+  color: #ff6f91;
+}
+
+h2 {
+  margin-block: 1rem;
+}
+
+footer{
+color: #ffc75f;
+    margin-block: 1rem;
+}
+
+
+/************** komponenter RØDT TEMA ***********/
+h1 {
+  font-family: "Gravitas One", serif;
+  color: #ff6f91;
+  margin-block: 2rem 1rem;
+}
+.rød{
+  color: #f41347;
+}
+
+h2 {
+  font-family: lora;
+  color: #ff8066;
+}
+
+h3 {
+  color: #ffc75f;
+  margin-block: 1rem 0rem;
+}
+
+h2 {
+  margin-block: 1rem;
+}
+
+img{
+width: 100%;
+height: auto;
+display: block;
+margin: 50px;
+border:20x solid burlywood;
+}
+
+
+footer{
+<p> color:coral
+>
+</p>
+}
+
+
+/************** galleri BRUN ***********/
+
+h1 {
+  font-family: "Gravitas One", serif;
+  color: #ff6f91;
+  margin-block: 2rem 1rem;
+}
+
+h2 {
+  font-family: lora;
+  color: #ff8066;
+}
+
+h3 {
+  color: #ffc75f;
+  margin-block: 1rem 0rem;
+}
+
+h2 {
+  margin-block: 1rem;
+}
+
+.side5{
+  color: #ffc75f;
+}
+footer{
+color: #ffc75f;
+    margin-block: 1rem;
+}
